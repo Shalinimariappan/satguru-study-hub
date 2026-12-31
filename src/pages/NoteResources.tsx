@@ -524,11 +524,11 @@ const notesResources2025: ResourceMap = {
 "6th-Std-Question-Papers": [
 
   // 1ST MID TERM
-  { "title": "6th First Mid Term English", "url": "/pdfs/2025-2026/6th/1st Mid Term/6th First Mid Term English Question paper 25-26.pdf" },
-  { "title": "6th First Mid Term Maths", "url": "/pdfs/2025-2026/6th/1st Mid Term/6th First Mid Term Maths Question paper 25-26.pdf" },
-  { "title": "6th First Mid Term Science", "url": "/pdfs/2025-2026/6th/1st Mid Term/6th First Mid Term Science Question paper 25-26.pdf" },
-  { "title": "6th First Mid Term Social Science", "url": "/pdfs/2025-2026/6th/1st Mid Term/6th First Mid Term Social Science Question paper 25-26.pdf" },
-  { "title": "6th First Mid Term Tamil", "url": "/pdfs/2025-2026/6th/1st Mid Term/6th First Mid Term Tamil Question paper 25-26.pdf" },
+  { "title": "6th First Mid Term English", "url": "/pdfs/2025-2026/6th/1st Mid term/6th First Mid Term English Question paper 25-26.pdf" },
+  { "title": "6th First Mid Term Maths", "url": "/pdfs/2025-2026/6th/1st Mid term/6th First Mid Term Maths Question paper 25-26.pdf" },
+  { "title": "6th First Mid Term Science", "url": "/pdfs/2025-2026/6th/1st Mid term/6th First Mid Term Science Question paper 25-26.pdf" },
+  { "title": "6th First Mid Term Social Science", "url": "/pdfs/2025-2026/6th/1st Mid term/6th First Mid Term Social Science Question paper 25-26.pdf" },
+  { "title": "6th First Mid Term Tamil", "url": "/pdfs/2025-2026/6th/1st Mid term/6th First Mid Term Tamil Question paper 25-26.pdf" },
 
   // 1ST TERM
   { "title": "6th First Term English", "url": "/pdfs/2025-2026/6th/1st Term/6th English1st Term question paper.pdf" },
@@ -542,11 +542,11 @@ const notesResources2025: ResourceMap = {
   { "title": "6th Second Mid Term Maths", "url": "/pdfs/2025-2026/6th/2nd Mid term/6th Maths 2nd mid term.pdf" },
   { "title": "6th Second Mid Term Science", "url": "/pdfs/2025-2026/6th/2nd Mid term/6th science 2nd mid term.pdf" },
   { "title": "6th Second Mid Term Social Science", "url": "/pdfs/2025-2026/6th/2nd Mid term/6th Social science 2nd Mid Term question paper.pdf" },
-  { "title": "6th Second Mid Term Tamil", "url": "/pdfs/2025-2026/6th/2nd Mid term/6th Tamil 2nd Mid term question paper.pdf" },
+  { "title": "6th Second Mid Term Tamil", "url": "/pdfs/2025-2026/6th/2nd Mid term/6th Tamil 2nd Mid Term question paper.pdf" },
 
   // 2ND TERM
   { "title": "6th Second Term English", "url": "/pdfs/2025-2026/6th/2nd Term/6th English 2nd Term question paper.pdf" },
-  { "title": "6th Second Term Maths", "url": "/pdfs/2025-2026/6th/2nd Term/6th Maths 2nd term question paper.pdf" },
+  { "title": "6th Second Term Maths", "url": "/pdfs/2025-2026/6th/2nd Term/6th Maths 2nd Term question paper.pdf" },
   { "title": "6th Second Term Science", "url": "/pdfs/2025-2026/6th/2nd Term/6th Science 2nd Term question paper.pdf" },
   { "title": "6th Second Term Social Science", "url": "/pdfs/2025-2026/6th/2nd Term/6th Social science 2nd Term question paper.pdf" },
   { "title": "6th Second Term Tamil", "url": "/pdfs/2025-2026/6th/2nd Term/6th Tamil 2nd Term question paper.pdf" },
@@ -556,7 +556,7 @@ const notesResources2025: ResourceMap = {
   { "title": "6th Third Mid Term Maths", "url": "/pdfs/2025-2026/6th/3rd Mid term/6th Maths 3rd Mid Term question paper.pdf" },
   { "title": "6th Third Mid Term Science", "url": "/pdfs/2025-2026/6th/3rd Mid term/6th Science 3rd Mid Term question paper.pdf" },
   { "title": "6th Third Mid Term Social Science", "url": "/pdfs/2025-2026/6th/3rd Mid term/6th Social science 3rd Mid Term question paper.pdf" },
-  { "title": "6th Third Mid Term Tamil", "url": "/pdfs/2025-2026/6th/3rd Mid term/6th Tamil 3rd Mid term question paper.pdf" },
+  { "title": "6th Third Mid Term Tamil", "url": "/pdfs/2025-2026/6th/3rd Mid term/6th Tamil 3rd Mid Term question paper.pdf" },
 
   // 3RD TERM
   { "title": "6th Third Term English", "url": "/pdfs/2025-2026/6th/3rd Term/6th English 3rd Term question paper.pdf" },
@@ -594,14 +594,14 @@ const notesResources2025: ResourceMap = {
   { "title": "7th Second Term Maths", "url": "/pdfs/2025-2026/7th/2nd term/7th Maths 2nd Term question paper.pdf" },
   { "title": "7th Second Term Science", "url": "/pdfs/2025-2026/7th/2nd term/7th Science 2nd Term question paper.pdf" },
   { "title": "7th Second Term Social Science", "url": "/pdfs/2025-2026/7th/2nd term/7th Social science 2nd Term question paper.pdf" },
-  { "title": "7th Second Term Tamil", "url": "/pdfs/2025-2026/7th/2nd term/7th Tamil 2nd term question paper.pdf" },
+  { "title": "7th Second Term Tamil", "url": "/pdfs/2025-2026/7th/2nd term/7th Tamil 2nd Term question paper.pdf" },
 
   // 3RD MID TERM
   { "title": "7th Third Mid Term English", "url": "/pdfs/2025-2026/7th/3rd Mid term/7th English 3rd Mid Term question paper.pdf" },
   { "title": "7th Third Mid Term Maths", "url": "/pdfs/2025-2026/7th/3rd Mid term/7th Maths 3rd Mid Term question paper.pdf" },
   { "title": "7th Third Mid Term Science", "url": "/pdfs/2025-2026/7th/3rd Mid term/7th Science 3rd Mid Term question paper.pdf" },
   { "title": "7th Third Mid Term Social Science", "url": "/pdfs/2025-2026/7th/3rd Mid term/7th Social science 3rd Mid Term question paper.pdf" },
-  { "title": "7th Third Mid Term Tamil", "url": "/pdfs/2025-2026/7th/3rd Mid term/7th Tamil 3rd Mid term question paper.pdf" },
+  { "title": "7th Third Mid Term Tamil", "url": "/pdfs/2025-2026/7th/3rd Mid term/7th Tamil 3rd Mid Term question paper.pdf" },
 
   // 3RD TERM
   { "title": "7th Third Term English", "url": "/pdfs/2025-2026/7th/3rd term/7th English 3rd Term question paper.pdf" },
@@ -649,31 +649,11 @@ const notesResources2025: ResourceMap = {
 
   // QUARTERLY
   { title: "8th Quarterly English", url: "/pdfs/2025-2026/8th/Quarterly/8th English quarterly exam question paper.pdf" },
-  { title: "8th Quarterly Maths", url: "/pdfs/2025-2026/8th/Quarterly/8th Maths  quarterly exam question paper.pdf" },
-  { title: "8th Quarterly Science", url: "/pdfs/2025-2026/8th/Quarterly/8th science  quarterly exam question paper.pdf" },
+  { title: "8th Quarterly Maths", url: "/pdfs/2025-2026/8th/Quarterly/8th Maths quarterly exam question paper.pdf" },
+  { title: "8th Quarterly Science", url: "/pdfs/2025-2026/8th/Quarterly/8th science quarterly exam question paper.pdf" },
   { title: "8th Quarterly Social Science", url: "/pdfs/2025-2026/8th/Quarterly/8th social science quarterly exam question paper.pdf" },
-  { title: "8th Quarterly Tamil", url: "/pdfs/2025-2026/8th/Quarterly/8th Tamil Quarterly  exam question paper.pdf" },
+  { title: "8th Quarterly Tamil", url: "/pdfs/2025-2026/8th/Quarterly/8th Tamil Quarterly exam question paper.pdf" },
 
-  // 2ND MID TERM
-  { title: "8th 2nd Mid Term English", url: "/pdfs/2025-2026/8th/2nd Mid Term/8th English 2nd Mid Term question paper.pdf" },
-  { title: "8th 2nd Mid Term Maths", url: "/pdfs/2025-2026/8th/2nd Mid Term/8th Maths 2nd Mid Term question paper.pdf" },
-  { title: "8th 2nd Mid Term Science", url: "/pdfs/2025-2026/8th/2nd Mid Term/8th Science 2nd Mid Term question paper.pdf" },
-  { title: "8th 2nd Mid Term Social Science", url: "/pdfs/2025-2026/8th/2nd Mid Term/8th Social science 2nd Mid Term question paper.pdf" },
-  { title: "8th 2nd Mid Term Tamil", url: "/pdfs/2025-2026/8th/2nd Mid Term/8th Tamil 2nd Mid Term question paper.pdf" },
-
-  // 3RD MID TERM
-  { title: "8th 3rd Mid Term English", url: "/pdfs/2025-2026/8th/3rd Mid term/8th English 3rd mid term question paper.pdf" },
-  { title: "8th 3rd Mid Term Maths", url: "/pdfs/2025-2026/8th/3rd Mid term/8th Maths 3rd mid term question paper.pdf" },
-  { title: "8th 3rd Mid Term Science", url: "/pdfs/2025-2026/8th/3rd Mid term/8th Science 3rd mid term question paper.pdf" },
-  { title: "8th 3rd Mid Term Social Science", url: "/pdfs/2025-2026/8th/3rd Mid term/8th Social science 3rd mid term question paper.pdf" },
-  { title: "8th 3rd Mid Term Tamil", url: "/pdfs/2025-2026/8th/3rd Mid term/8th Tamil 3rd mid term question paper.pdf" },
-
-  // ANNUAL EXAM
-  { title: "8th Annual Exam English", url: "/pdfs/2025-2026/8th/Annual Exam/8th English 3rd Term question paper.pdf" },
-  { title: "8th Annual Exam Maths", url: "/pdfs/2025-2026/8th/Annual Exam/8th Maths 3rd Term question paper.pdf" },
-  { title: "8th Annual Exam Science", url: "/pdfs/2025-2026/8th/Annual Exam/8th Science Annual exam question paper.pdf" },
-  { title: "8th Annual Exam Social Science", url: "/pdfs/2025-2026/8th/Annual Exam/8th Social science Annual exam question paper.pdf" },
-  { title: "8th Annual Exam Tamil", url: "/pdfs/2025-2026/8th/Annual Exam/8th Tamil 3rd Term question paper.pdf" },
 ],
 
 
@@ -707,7 +687,7 @@ const notesResources2025: ResourceMap = {
   // ANNUAL EXAM
   { title: "9th Annual Exam English", url: "/pdfs/2025-2026/9th/Annual Exam/9th English Annual exam question paper.pdf" },
   { title: "9th Annual Exam Maths", url: "/pdfs/2025-2026/9th/Annual Exam/9th Maths annual exam question paper.pdf" },
-  { title: "9th Annual Exam Science", url: "/pdfs/2025-2026/9th/Annual Exam/9th Science annual exam question paper.pdf" },
+  { title: "9th Annual Exam Science", url: "/pdfs/2025-2026/9th/Annual Exam/9th Science Annual exam question paper.pdf" },
   { title: "9th Annual Exam Social Science", url: "/pdfs/2025-2026/9th/Annual Exam/9th Social science Annual exam question paper.pdf" },
   { title: "9th Annual Exam Tamil", url: "/pdfs/2025-2026/9th/Annual Exam/9th Tamil annual exam question paper.pdf" },
 
@@ -760,10 +740,11 @@ const notesResources2025: ResourceMap = {
   { title: "10th Public Exam Tamil", url: "/pdfs/2025-2026/10th/PUBLIC/10th Tamil public question paper.pdf" },
 
   // QUARTERLY
-  { title: "10th Quarterly English", url: "/pdfs/2025-2026/10th/PUBLIC/Quarterly/10th  English quarterly exam 2025-2026.pdf" },
-  { title: "10th Quarterly Science", url: "/pdfs/2025-2026/10th/PUBLIC/Quarterly/10th Science quarterly exam 2025-2026.pdf" },
-  { title: "10th Quarterly Tamil", url: "/pdfs/2025-2026/10th/PUBLIC/Quarterly/10th Tamil quarterly exam 2025-2026.pdf" },
+  { title: "10th Quarterly English", url: "/pdfs/2025-2026/10th/Quarterly/10th English quarterly exam 2025-2026.pdf" },
+  { title: "10th Quarterly Science", url: "/pdfs/2025-2026/10th/Quarterly/10th Science quarterly exam 2025-2026.pdf" },
+  { title: "10th Quarterly Tamil", url: "/pdfs/2025-2026/10th/Quarterly/10th Tamil quarterly exam 2025-2026.pdf" },
 ],
+
 
 
 // --------------------------------------------------
@@ -794,8 +775,8 @@ const notesResources2025: ResourceMap = {
   { title: "11th Half Yearly Accountancy", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th Accountancy half yearly question paper.pdf" },
   { title: "11th Half Yearly Business Maths", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th BM half yearly question paper.pdf" },
   { title: "11th Half Yearly Computer Application", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th CA Half yearly question paper.pdf" },
-  { title: "11th Half Yearly Commerce", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th Commerce half yearly question paper.pdf" },
-  { title: "11th Half Yearly Economics", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th Economics half yearly question paper.pdf" },
+  { title: "11th Half Yearly Commerce", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th Commerce Half yearly question paper.pdf" },
+  { title: "11th Half Yearly Economics", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th Economics Half yearly question paper.pdf" },
   { title: "11th Half Yearly English", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th English half yearly question paper.pdf" },
   { title: "11th Half Yearly Tamil", url: "/pdfs/2025-2026/11TH COM/HALF YEARLY/11th Tamil half yearly question paper.pdf" },
 
@@ -814,7 +795,7 @@ const notesResources2025: ResourceMap = {
   { title: "11th Public Exam Commerce", url: "/pdfs/2025-2026/11TH COM/PUBLIC EXAM/11th commerce common annual examination question paper.pdf" },
   { title: "11th Public Exam Economics", url: "/pdfs/2025-2026/11TH COM/PUBLIC EXAM/11th Economics common annual examination question paper.pdf" },
   { title: "11th Public Exam English", url: "/pdfs/2025-2026/11TH COM/PUBLIC EXAM/11th English common annual examination question paper.pdf" },
-  { title: "11th Public Exam Tamil", url: "/pdfs/2025-2026/11TH COM/PUBLIC EXAM/11th Tamil common annual examination question paper.pdf" },
+  { title: "11th Public Exam Tamil", url: "/pdfs/2025-2026/11TH COM/PUBLIC EXAM/11th Tamil common annual exam question paper.pdf" },
 
   // QUARTERLY EXAM
   { title: "11th Quarterly Accountancy", url: "/pdfs/2025-2026/11TH COM/QUATERLY EXAM/11th Accountancy Quarterly question paper.pdf" },
@@ -883,7 +864,7 @@ const notesResources2025: ResourceMap = {
 
 "12th-Std-Commerce-Question-Papers": [
   // 1ST MID TERM
-  { title: "12th 1st Mid Term Computer Application", url: "/pdfs/2025-2026/12TH COM/1st MID TERM/12th 1st mid term Computer Application.pdf" },
+  { title: "12th 1st Mid Term Computer Application", url: "/pdfs/2025-2026/12TH COM/1st MID TERM/12th 1st Mid term Computer Application.pdf" },
   { title: "12th 1st Mid Term English", url: "/pdfs/2025-2026/12TH COM/1st MID TERM/12th 1st Mid Term English.pdf" },
   { title: "12th 1st Mid Term Accountancy", url: "/pdfs/2025-2026/12TH COM/1st MID TERM/12th Accountancy 1st Mid Term question paper.pdf" },
   { title: "12th 1st Mid Term Business Maths", url: "/pdfs/2025-2026/12TH COM/1st MID TERM/12th First Mid term BM.pdf" },
@@ -915,7 +896,7 @@ const notesResources2025: ResourceMap = {
   { title: "12th 2nd Revision Computer Application", url: "/pdfs/2025-2026/12TH COM/2nd Revision/12th CA Final & model examination question paper.pdf" },
   { title: "12th 2nd Revision Commerce", url: "/pdfs/2025-2026/12TH COM/2nd Revision/12th Commerce Final & model examination question paper.pdf" },
   { title: "12th 2nd Revision Economics", url: "/pdfs/2025-2026/12TH COM/2nd Revision/12th economics Final & model examination question paper.pdf" },
-  { title: "12th 2nd Revision English", url: "/pdfs/2025-2026/12TH COM/2nd Revision/12th English final & model examination question paper.pdf" },
+  { title: "12th 2nd Revision English", url: "/pdfs/2025-2026/12TH COM/2nd Revision/12th English Final & model examination question paper.pdf" },
   { title: "12th 2nd Revision Tamil", url: "/pdfs/2025-2026/12TH COM/2nd Revision/12th Tamil final & model examination question paper.pdf" },
 
   // HALF YEARLY
@@ -933,7 +914,6 @@ const notesResources2025: ResourceMap = {
   { title: "12th Commerce One Mark", url: "/pdfs/2025-2026/12TH COM/One Mark/12th commerce One marks question paper.pdf" },
   { title: "12th Economics One Mark", url: "/pdfs/2025-2026/12TH COM/One Mark/12th economics one marks question paper.pdf" },
   { title: "12th English One Mark", url: "/pdfs/2025-2026/12TH COM/One Mark/12th english one mark question paper.pdf" },
-  { title: "12th Business Maths One Mark", url: "/pdfs/2025-2026/12TH COM/One Mark/12th BM one marks question paper.pdf" },
   { title: "12th Tamil One Mark", url: "/pdfs/2025-2026/12TH COM/One Mark/12th Tamil One marks question paper.pdf" },
 
   // PUBLIC EXAM
@@ -948,7 +928,7 @@ const notesResources2025: ResourceMap = {
   // QUARTERLY
   { title: "12th Accountancy Quarterly", url: "/pdfs/2025-2026/12TH COM/Quarterly/12th Accountancy Quarterly question paper.pdf" },
   { title: "12th Business Maths Quarterly", url: "/pdfs/2025-2026/12TH COM/Quarterly/12th BM Quarterly question paper.pdf" },
-  { title: "12th Computer Application Quarterly", url: "/pdfs/2025-2026/12TH COM/Quarterly/12th CS Quarterly Question answ.pdf" },
+  { title: "12th Computer Application Quarterly", url: "/pdfs/2025-2026/12TH COM/Quarterly/12th CA Quarterly question paper.pdf"},
   { title: "12th Commerce Quarterly", url: "/pdfs/2025-2026/12TH COM/Quarterly/12th commerce Quarterly question paper.pdf" },
   { title: "12th Economics Quarterly", url: "/pdfs/2025-2026/12TH COM/Quarterly/12th Economics Quarterly question paper.pdf" },
   { title: "12th English Quarterly", url: "/pdfs/2025-2026/12TH COM/Quarterly/12th English Quarterly question paper.pdf" },
@@ -1022,7 +1002,7 @@ const notesResources2025: ResourceMap = {
   // QUARTERLY
   { title: "12th Biology Quarterly", url: "/pdfs/2025-2026/12TH SCI/QUARTERLY/12th Biology Quarterly question paper.pdf" },
   { title: "12th Chemistry Quarterly", url: "/pdfs/2025-2026/12TH SCI/QUARTERLY/12th Chemistry Quarterly question paper.pdf" },
-  { title: "12th Computer Science Quarterly", url: "/pdfs/2025-2026/12TH SCI/QUARTERLY/12th CS Quarterly Question answ.pdf" },
+  { title: "12th Computer Science Quarterly", url: "/pdfs/2025-2026/12TH SCI/QUARTERLY/12th CS Quarterly Question answer.pdf"},
   { title: "12th English Quarterly", url: "/pdfs/2025-2026/12TH SCI/QUARTERLY/12th English Quarterly question paper.pdf" },
   { title: "12th Mathematics Quarterly", url: "/pdfs/2025-2026/12TH SCI/QUARTERLY/12th Maths Quarterly question paper.pdf" },
   { title: "12th Physics Quarterly", url: "/pdfs/2025-2026/12TH SCI/QUARTERLY/12th Physics Quarterly Question paper.pdf" },
