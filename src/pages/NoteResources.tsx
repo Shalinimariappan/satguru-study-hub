@@ -562,7 +562,6 @@ const notesResources2025: ResourceMap = {
   { "title": "6th Third Term English", "url": "/pdfs/2025-2026/6th/3rd Term/6th English 3rd Term question paper.pdf" },
   { "title": "6th Third Term Maths", "url": "/pdfs/2025-2026/6th/3rd Term/6th Maths 3rd Term question paper.pdf" },
   { "title": "6th Third Term Science", "url": "/pdfs/2025-2026/6th/3rd Term/6th Science 3rd Term question paper.pdf" },
-  { "title": "6th Third Term Social Science", "url": "/pdfs/2025-2026/6th/3rd Term/6th Social science 3rd Term question paper.pdf" },
   { "title": "6th Third Term Tamil", "url": "/pdfs/2025-2026/6th/3rd Term/6th Tamil 3rd Term question paper.pdf" },
 ],
 
